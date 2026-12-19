@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:00:10.327678+09:00",
+  "updated_at": "2026-12-20T08:00:10.380657+09:00",
   "assets": {
     "nasdaq": {
       "name_kr": "나스닥",
@@ -22,12 +22,12 @@
       "driver": "trend_ma120",
       "signal": "sell",
       "signal_label": "매도",
-      "ma120": 98382941.6667,
+      "ma120": 98382441.6667,
       "fg_score": 12.0,
       "fg_rating": "extreme fear",
-      "price": 64058000.0,
+      "price": 63998000.0,
       "high_365d": 142160000.0,
-      "mdd_pct": -54.94,
+      "mdd_pct": -54.98,
       "as_of": "2026-12-19",
       "currency": "KRW",
       "unit_note": ""
@@ -38,8 +38,8 @@
       "signal": "sell",
       "signal_label": "매도",
       "follows": "비트코인",
-      "ref_price": 64058000.0,
-      "ref_ma120": 98382941.6667,
+      "ref_price": 63998000.0,
+      "ref_ma120": 98382441.6667,
       "fg_score": 12.0,
       "fg_rating": "extreme fear",
       "price": 1078.0,
