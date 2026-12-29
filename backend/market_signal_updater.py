@@ -552,6 +552,9 @@ def build_vix_asset(name_kr, df, days: int = 365):
     high = float(recent["close"].max())
     low = float(recent["close"].min())
     as_of = recent["date"].iloc[-1].strftime("%Y-%m-%d")
+    # 전일 대비 변동률(%): 전일 종가 대비 오늘 종가가 얼마나 올랐는지/내렸는지
+    prev = float(recent["close"].iloc[-2]) if len(recent) >= 2 else None
+    change_pct = round((current / prev - 1) * 100, 2) if prev else None
     if current < 20:
         state = "안정"
     elif current < 30:
@@ -565,6 +568,8 @@ def build_vix_asset(name_kr, df, days: int = 365):
         "signal_label": "참고",
         "vix": round(current, 2),
         "vix_state": state,
+        "prev_close": round(prev, 2) if prev else None,
+        "change_pct": change_pct,
         "high_365d": round(high, 2),
         "low_365d": round(low, 2),
         "as_of": as_of,
