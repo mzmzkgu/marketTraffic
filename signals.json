@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:00:10.952133+09:00",
+  "updated_at": "2027-01-02T12:00:11.067197+09:00",
   "assets": {
     "nasdaq": {
       "name_kr": "나스닥",
@@ -22,12 +22,12 @@
       "driver": "trend_ma120",
       "signal": "sell",
       "signal_label": "매도",
-      "ma120": 93341108.3333,
+      "ma120": 93340741.6667,
       "fg_score": 12.0,
       "fg_rating": "extreme fear",
-      "price": 64154000.0,
+      "price": 64110000.0,
       "high_365d": 142160000.0,
-      "mdd_pct": -54.87,
+      "mdd_pct": -54.9,
       "as_of": "2027-01-02",
       "currency": "KRW",
       "unit_note": ""
@@ -38,8 +38,8 @@
       "signal": "sell",
       "signal_label": "매도",
       "follows": "비트코인",
-      "ref_price": 64154000.0,
-      "ref_ma120": 93341108.3333,
+      "ref_price": 64110000.0,
+      "ref_ma120": 93340741.6667,
       "fg_score": 12.0,
       "fg_rating": "extreme fear",
       "price": 981.0,
@@ -54,7 +54,7 @@
       "driver": "kimchi_premium",
       "signal": "hold",
       "signal_label": "관망",
-      "premium_pct": 1.9,
+      "premium_pct": 1.77,
       "high_365d": 4.99,
       "low_365d": -3.5,
       "as_of": "2027-01-02"
